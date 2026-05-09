@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBE6C2"/>
+      <stop offset="1" stop-color="#F1DCB6"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#F4C282"/>
+      <stop offset="1" stop-color="#7E4E1E"/>
+    </radialGradient>
+    <radialGradient id="cream" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#FBEAD3"/>
+      <stop offset="1" stop-color="#C58B4A"/>
+    </radialGradient>
+    <radialGradient id="choc" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#7A4A24"/>
+      <stop offset="1" stop-color="#3A1F0F"/>
+    </radialGradient>
+    <radialGradient id="rasp" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#E07385"/>
+      <stop offset="1" stop-color="#7C1F2D"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="260" rx="170" ry="20" fill="#5C3A12" opacity="0.15"/>
+  <g transform="translate(120,90)">
+            <ellipse cx="80" cy="80" rx="90" ry="60" fill="#E0AB6C" stroke="#7E4E1E" stroke-width="3"/>
+            <g fill="#5C3A12">
+              <circle cx="40" cy="60" r="5"/>
+              <circle cx="90" cy="50" r="5"/>
+              <circle cx="120" cy="80" r="5"/>
+              <circle cx="60" cy="100" r="5"/>
+              <circle cx="100" cy="110" r="5"/>
+            </g>
+          </g>
+</svg>

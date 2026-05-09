@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8F0"/>
+      <stop offset="1" stop-color="#F1DCB6"/>
+    </linearGradient>
+    <radialGradient id="bun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F0BD7C"/>
+      <stop offset="1" stop-color="#8E5A24"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g transform="translate(720,180)">
+    <ellipse cx="160" cy="160" rx="220" ry="150" fill="url(#bun)" stroke="#5C3A12" stroke-width="4"/>
+    <path d="M30 130 q140 -70 260 0 M30 170 q140 -70 260 0 M40 200 q140 -60 240 0" stroke="#FFF8F0" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="160" cy="55" rx="120" ry="20" fill="#FFFFFF" opacity="0.4"/>
+  </g>
+  <text x="80" y="220" font-family="Georgia, serif" font-size="72" fill="#2A1B12" font-weight="700">Домашняя выпечка</text>
+  <text x="80" y="290" font-family="Georgia, serif" font-size="32" fill="#7B6A5C">Свежий хлеб, круассаны и торты</text>
+  <text x="80" y="330" font-family="Georgia, serif" font-size="32" fill="#7B6A5C">с доставкой и оплатой онлайн</text>
+  <g transform="translate(80,420)">
+    <rect width="240" height="70" rx="35" fill="#C58B4A"/>
+    <text x="120" y="46" font-family="system-ui, sans-serif" font-size="26" fill="#FFFFFF" text-anchor="middle">Открыть меню</text>
+  </g>
+</svg>

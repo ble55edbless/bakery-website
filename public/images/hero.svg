@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBE6C2"/>
+      <stop offset="1" stop-color="#E9C58A"/>
+    </linearGradient>
+    <radialGradient id="bread" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#F4C282"/>
+      <stop offset="1" stop-color="#7E4E1E"/>
+    </radialGradient>
+    <radialGradient id="cake" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#FBEAD3"/>
+      <stop offset="1" stop-color="#C58B4A"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Plate -->
+  <ellipse cx="400" cy="500" rx="320" ry="40" fill="#5C3A12" opacity="0.18"/>
+  <!-- Loaf -->
+  <g transform="translate(120,180)">
+    <ellipse cx="160" cy="160" rx="180" ry="120" fill="url(#bread)" stroke="#5C3A12" stroke-width="3"/>
+    <path d="M60 110 q100 -50 200 0 M60 150 q100 -50 200 0 M70 190 q100 -50 180 0" stroke="#FFF8F0" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <ellipse cx="160" cy="60" rx="80" ry="18" fill="#FFFFFF" opacity="0.45"/>
+  </g>
+  <!-- Croissant -->
+  <g transform="translate(490,90)">
+    <path d="M0 80 Q40 0 130 30 Q220 60 240 130 Q170 90 130 100 Q90 110 40 150 Q-20 130 0 80 Z" fill="#E0AB6C" stroke="#7E4E1E" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M30 90 Q80 60 130 80 M70 110 Q120 90 170 110" stroke="#FFFFFF" stroke-width="2.5" fill="none" opacity="0.6"/>
+  </g>
+  <!-- Cupcake -->
+  <g transform="translate(520,340)">
+    <path d="M30 120 L0 60 L150 60 L120 120 Z" fill="#C58B4A" stroke="#5C3A12" stroke-width="3"/>
+    <path d="M10 60 q65 -50 130 0" fill="url(#cake)" stroke="#5C3A12" stroke-width="3"/>
+    <circle cx="75" cy="32" r="8" fill="#B23A48"/>
+  </g>
+  <!-- Wheat -->
+  <g transform="translate(80,40)" opacity="0.65">
+    <path d="M0 200 Q40 100 80 0" stroke="#8E5A24" stroke-width="3" fill="none"/>
+    <ellipse cx="20" cy="160" rx="6" ry="14" fill="#C58B4A" transform="rotate(-30 20 160)"/>
+    <ellipse cx="35" cy="120" rx="6" ry="14" fill="#C58B4A" transform="rotate(-30 35 120)"/>
+    <ellipse cx="55" cy="80" rx="6" ry="14" fill="#C58B4A" transform="rotate(-30 55 80)"/>
+    <ellipse cx="70" cy="40" rx="6" ry="14" fill="#C58B4A" transform="rotate(-30 70 40)"/>
+  </g>
+</svg>

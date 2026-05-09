@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBE6C2"/>
+      <stop offset="1" stop-color="#F1DCB6"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#F4C282"/>
+      <stop offset="1" stop-color="#7E4E1E"/>
+    </radialGradient>
+    <radialGradient id="cream" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#FBEAD3"/>
+      <stop offset="1" stop-color="#C58B4A"/>
+    </radialGradient>
+    <radialGradient id="choc" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#7A4A24"/>
+      <stop offset="1" stop-color="#3A1F0F"/>
+    </radialGradient>
+    <radialGradient id="rasp" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#E07385"/>
+      <stop offset="1" stop-color="#7C1F2D"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <ellipse cx="200" cy="260" rx="170" ry="20" fill="#5C3A12" opacity="0.15"/>
+  <g transform="translate(80,90)">
+            <ellipse cx="120" cy="80" rx="130" ry="80" fill="url(#cream)" stroke="#7E4E1E" stroke-width="3"/>
+            <g fill="#9CB04A" stroke="#5A7A3B" stroke-width="2">
+              <path d="M50 70 q15 -35 25 0 q15 30 -25 0 Z"/>
+              <path d="M120 60 q15 -35 25 0 q15 30 -25 0 Z"/>
+              <path d="M190 70 q15 -35 25 0 q15 30 -25 0 Z"/>
+              <path d="M85 100 q15 -35 25 0 q15 30 -25 0 Z"/>
+              <path d="M155 100 q15 -35 25 0 q15 30 -25 0 Z"/>
+            </g>
+          </g>
+</svg>

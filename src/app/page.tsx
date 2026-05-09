@@ -1,101 +1,83 @@
+import Link from "next/link";
 import Image from "next/image";
+import { getMenu } from "@/lib/menu";
+import { ProductCard } from "@/components/ProductCard";
+import { HeroAnimated } from "@/components/HeroAnimated";
 
-export default function Home() {
+export const revalidate = 600;
+
+export default async function HomePage() {
+  const menu = await getMenu();
+  const featured = menu.items.filter((i) => i.available).slice(0, 6);
+
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="https://nextjs.org/icons/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="https://nextjs.org/icons/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <>
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0 -z-10 bg-gradient-to-b from-cream via-cream/60 to-transparent" />
+        <div className="container-x py-16 md:py-24 grid gap-12 md:grid-cols-2 items-center">
+          <HeroAnimated>
+            <h1 className="font-display text-4xl md:text-5xl lg:text-6xl leading-tight text-balance">
+              Свежий хлеб и десерты <span className="text-crust">ручной работы</span> — каждый день
+            </h1>
+            <p className="mt-5 text-lg text-muted max-w-xl">
+              Печём по семейным рецептам на закваске и качественных ингредиентах. Доставка по городу или самовывоз.
+            </p>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link href="/menu" className="btn-primary text-base">Открыть меню</Link>
+              <Link href="/delivery" className="btn-secondary text-base">Условия доставки</Link>
+            </div>
+          </HeroAnimated>
+          <div className="relative h-72 md:h-96 lg:h-[420px]">
+            <div className="absolute inset-0 rounded-[2rem] bg-white/60 shadow-soft border border-border overflow-hidden">
+              <Image
+                src="/images/hero.svg"
+                alt="Свежая выпечка"
+                fill
+                priority
+                sizes="(max-width: 768px) 100vw, 50vw"
+                className="object-cover"
+              />
+            </div>
+            <div className="absolute -top-6 -left-6 hidden md:block animate-floatY">
+              <span className="rounded-full bg-white shadow-soft px-4 py-2 text-sm border border-border">
+                🥖 На закваске 24ч
+              </span>
+            </div>
+            <div className="absolute -bottom-4 -right-4 hidden md:block animate-floatY [animation-delay:1s]">
+              <span className="rounded-full bg-white shadow-soft px-4 py-2 text-sm border border-border">
+                🍰 Без консервантов
+              </span>
+            </div>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+      </section>
+
+      <section className="container-x py-16">
+        <div className="flex items-end justify-between gap-4 mb-8">
+          <h2 className="font-display text-3xl md:text-4xl">Хиты пекарни</h2>
+          <Link href="/menu" className="text-sm text-crustDark hover:underline">Всё меню →</Link>
+        </div>
+        <div className="grid gap-5 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
+          {featured.map((item) => (
+            <ProductCard key={item.id} item={item} />
+          ))}
+        </div>
+      </section>
+
+      <section className="container-x py-16">
+        <div className="grid gap-6 md:grid-cols-3">
+          {[
+            { title: "Закваска и время", text: "Длительная ферментация и натуральная закваска для глубокого вкуса хлеба." },
+            { title: "Сезонные ингредиенты", text: "Работаем с локальными фермерами и используем сезонные фрукты и ягоды." },
+            { title: "Без консервантов", text: "Только мука, вода, соль и любовь — никаких улучшителей и сухих смесей." },
+          ].map((b) => (
+            <div key={b.title} className="card p-6">
+              <h3 className="font-display text-xl mb-2">{b.title}</h3>
+              <p className="text-sm text-muted">{b.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </>
   );
 }
